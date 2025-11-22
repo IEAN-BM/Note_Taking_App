@@ -1,0 +1,33 @@
+{
+  "name": "using-pre-built-react-components",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "main": "src/index.js",
+  "dependencies": {
+    "react": "16.8.6",
+    "react-dom": "16.8.6",
+    "react-scripts": "3.2.0",
+    "@mui/icons-material": "7.3.5",
+    "@mui/material": "7.3.5",
+    "material-icons": "1.13.14",
+    "@material-table/core": "6.5.2",
+    "@material-icons/svg": "1.0.33",
+    "material-components-web": "14.0.0"
+  },
+  "devDependencies": {
+    "typescript": "3.3.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test --env=jsdom",
+    "eject": "react-scripts eject"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "not ie <= 11",
+    "not op_mini all"
+  ]
+}
